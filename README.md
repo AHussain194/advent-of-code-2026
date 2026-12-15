@@ -7,3 +7,4 @@ My solutions to Advent of Code 2026, written in C#.
 | Day | Puzzle     | Part 1 | Part 2 |
 |-----|------------|--------|--------|
 | 1   | Dusty Shed | ⭐     | ⭐     |
+| 2   | Fulminating Farmland | ⭐     | ⭐     |
