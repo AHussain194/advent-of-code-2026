@@ -10,3 +10,4 @@ My solutions to Advent of Code 2026, written in C#.
 | 2   | Fulminating Farmland | ⭐     | ⭐     |
 | 3   | Foggy Forest | ⭐     | ⭐     |
 | 4   | Perilous Pier | ⭐     | ⭐     |
+| 5   | Rhythmic Factory     | ⭐     | ⭐     |
